@@ -1,0 +1,10 @@
+{
+  "forwardPorts": [7071],
+  "portsAttributes": {
+    "7071": {
+      "label": "Azure Functions",
+      "onAutoForward": "openBrowser",
+      "visibility": "public"
+    }
+  }
+}

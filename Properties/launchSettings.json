@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "chatbot_func": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7110",
+      "launchBrowser": false
+    }
+  }
+}
